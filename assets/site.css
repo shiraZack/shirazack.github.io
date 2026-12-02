@@ -637,6 +637,8 @@ a.card{text-decoration:none}
 .sig-foot .ul svg{position:absolute; left:-3%; bottom:-.16em; width:108%; height:.32em; overflow:visible}
 .sig-foot .ul svg path{fill:var(--sage,#F2C76E)}
 .privacy{margin-top:var(--s2); font-size:.85rem; color:var(--on-dark-muted)}
+.privacy-link{margin-inline-start:.9em; padding:0; border:0; background:none; font:inherit; color:inherit; opacity:.7; cursor:pointer; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px}
+.privacy-link:hover,.privacy-link:focus-visible{opacity:1}
 .contact .foot{margin-top:var(--s3)}
 
 /* selected projects: carousel on desktop, swipe row on phones and tablets */

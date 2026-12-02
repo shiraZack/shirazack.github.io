@@ -526,13 +526,16 @@ if(ROOT) P.forEach(p=>{ p.img=U(p.img);
   if(p.decisions) p.decisions.forEach(d=>{ d.img=U(d.img); }); });
 
 /* ---------- analytics: paste a Google Analytics 4 measurement ID (G-...) to turn it on ---------- */
-const GA_ID="";
+const GA_ID="G-S15B910HQG";
 const track=(name,params)=>{ try{ if(window.gtag) window.gtag("event",name,params||{}); }catch(e){} };
 if(GA_ID && /^https?:/.test(location.protocol)){
   const s=document.createElement("script"); s.async=true; s.src="https://www.googletagmanager.com/gtag/js?id="+GA_ID; document.head.appendChild(s);
   window.dataLayer=window.dataLayer||[]; window.gtag=function(){ window.dataLayer.push(arguments); };
   window.gtag("js",new Date()); window.gtag("config",GA_ID);
-  document.querySelectorAll("[data-privacy]").forEach(el=>{ el.hidden=false; });
+  /* a small "פרטיות" link in the footer; the GA notice opens only when it is clicked */
+  document.querySelectorAll("[data-privacy-link]").forEach(b=>{ b.hidden=false;
+    b.addEventListener("click",()=>{ const n=document.getElementById("privacy-note"); if(!n) return;
+      n.hidden=!n.hidden; b.setAttribute("aria-expanded",String(!n.hidden)); }); });
 }
 document.addEventListener("click",e=>{ const t=e.target.closest("[data-track]"); if(t) track(t.dataset.track,{page_type:PAGE,project:PID||undefined}); });
 document.addEventListener("play",e=>{ if(e.target&&e.target.tagName==="VIDEO") track("video_play",{project:PID||e.target.dataset.project||""}); },true);
