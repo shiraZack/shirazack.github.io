@@ -290,6 +290,43 @@ const P=[
    output:"סרטון אנימציה של 1:37 דקות.", learned:"",
    shots:[["img/dino-museum.jpg","פתיחה במוזיאון"],["img/dino-fossil.jpg","מוצאים מאובן"]],
    tools:"Unity, C#", link:"" },
+{ id:"dam", group:"more", cats:["learn","digital"], cover:()=>COV.cube(),
+   img:"img/dam-play.jpg", imgAlt:"מתוך המשחק סדר את הסכר: הבונה שוחה מול הסכר, ועליו השאלה ״סדרו את החיות מהקטנה ביותר לגדולה ביותר״",
+   status:"הושלם", context:"פרויקט גמר, שנה ב׳ · Unity",
+   title:"סדר את הסכר: משחק למידה",
+   short:"פרויקט הגמר של שנה ב׳: משחק תלת־ממד שבו עוזרים לבונה לסתום את הפרצות בסכר, ומסדרים פריטים לפי הסדר הנכון לפני שהגל מגיע.",
+   note:"״הפרויקט המשולש״ הוא חידוש בקורס: הוא משלב משחקי למידה בעולמות תלת־ממד.",
+   challenge:"[[מה המשחק מלמד, ולמי הוא מיועד]]",
+   audience:"[[מי השחקנים: תלמידים? באיזה גיל?]]",
+   role:"העיצוב והמודלים ב־Blender, ושותפות באפיון ובמסכים של המשחק ושל המחולל.",
+   didTitle:"מה יש במשחק",
+   did:["שאלות סידור, למשל ״סדרו את החיות מהקטנה ביותר לגדולה ביותר בעולם שלנו״.",
+        "הבונה שוחה אל בול העץ הנכון, לוקח אותו וסותם איתו את הפרצה המתאימה בסכר.",
+        "זמן מוגבל עד שהגל מגיע, ושלושה ניסיונות כושלים מחזירים את הבולים למקומם.",
+        "מחולל משחקים: אפשר לבנות משחק עם שאלות חדשות, והשחקנים נכנסים אליו עם קוד.",
+        "סרטון פתיחה והוראות מאוירות בחמישה שלבים."],
+   output:"משחק תלת־ממד שעובד בדפדפן, עם מחולל לבניית משחקים חדשים.", learned:"",
+   shots:[["img/dam-title.jpg","מסך הפתיחה"],["img/dam-play.jpg","שאלה בזמן המשחק"],["img/dam-intro.jpg","מתוך סרטון הפתיחה"]],
+   tools:"Unity · Blender · Meshy AI · Codex · Claude", link:"[[קישור למשחק: בכתובת מופיעים שמות חברות הצוות, להחליט אם להציג]]" },
+{ id:"behind-screen", group:"more", cats:["learn","digital"], cover:()=>COV.browser(),
+   img:"img/bts-home.jpg", imgAlt:"מסך הפתיחה של Behind the Screen: כותרת גדולה על רקע כחול כהה עם כוכבים, ושדה לשם הלומד",
+   url:"https://shirazack.github.io/behind-the-screen/", urlLabel:"לחוויה המלאה ↗",
+   status:"הושלם", context:"לומדה אינטראקטיבית · נציגי מוקד",
+   title:"Behind the Screen: מה קורה מאחורי המסך",
+   short:"לומדה של כ־15 דקות לנציגי מוקד: מסע בשכבות 7, 6 ו־5 של מודל OSI, כדי לדעת לשאול את השאלות שמקצרות את הדרך לפתרון.",
+   challenge:"כל פנייה במוקד מתחילה בפעולה פשוטה על המסך. כשמבינים מה קורה מאחוריה, יודעים לשאול את השאלות שמקצרות את הדרך לפתרון.",
+   audience:"נציגי מוקד, בלי צורך בידע טכני קודם.",
+   role:"עיצוב האתר, העלאתו לרשת, בניית האינטראקציות ותיקונים. עבדתי עם כלי AI אחרי שהגדרנו את הצורך, את קהל היעד ואת התוכן, ובעזרת פרומפטים מפורטים ודוגמאות המחשתי במילים את החוויה באתר ואת המעבר בין השכבות.",
+   didTitle:"מה יש בלומדה",
+   did:["יסודות: חמישה רעיונות קצרים, כל אחד עם שאלת בדיקה.",
+        "עוקבים אחרי צילום מסך של תקלה שנשלח למוקד, ורואים מה קורה לו בכל שכבה.",
+        "הדגמות אינטראקטיביות בכל שכבה, למשל פתיחת יוטיוב ושליחת סלפי.",
+        "תרגול על תקלות אמיתיות, כמו ״האימוג׳י הפך ל־▯▯״ או ״ההעלאה נפלה ב־70%״: בוחרים באיזו שכבה הבעיה.",
+        "חוויה אישית: הלומדים נקראים בשמם, עם קריינית, מוזיקה וצלילים שאפשר לכבות."],
+   output:"לומדה אינטראקטיבית שעובדת בדפדפן, כ־15 דקות.",
+   learned:"AI מגיע לתוצאה מדויקת כשמגדירים בבהירות מה רוצים, נותנים הקשר, השראות ודוגמאות, ולא רק מה לא לעשות. החשיבה, פיצוח התוכן והבנת הצורך נשארים אצלי. כל תוצר של הכלי עובר בדיקה ביקורתית: האם המידע אמין, האם יש הטיות, והאם הוא מתאים למטרה ולקהל.",
+   shots:[["img/bts-home.jpg","מסך הפתיחה"],["img/bts-basics.jpg","יסודות: מי מדבר עם מי?"],["img/bts-send.jpg","פנייה חדשה למוקד, רגע לפני השליחה"]],
+   tools:"React · JavaScript · כלי AI", link:"" },
 { id:"pirates", group:"more", cats:["digital","design"], cover:()=>COV.cube(),
    img:"img/pirate-play.jpg", imgAlt:"מתוך המשחק Pirate Invaders: ספינת השחקן יורה כדור תותח לעבר שורות של ספינות פיראטים",
    url:"https://shirazack.github.io/PirateInvaders/", urlLabel:"לשחק במשחק ↗",
@@ -463,14 +500,22 @@ const P=[
    output:"", learned:"",
    tools:"", link:"" },
 { id:"new-school", group:"now", cover:()=>COV.browser(),
-   status:"בתהליך", warm:true, context:"New School · מטלה",
-   title:"יחידת לימוד מקוונת",
-   short:"תכנון ובניית יחידת לימוד מקוונת באתר, לארגון New School.",
+   img:"img/ns-home.jpg", imgAlt:"עמוד הפתיחה של היחידה ״מתכננים למידה לבוחן״: כותרת גדולה וגלובוס מאויר עם בועות ״Hello!״, ״Bonjour״ ו״مرحبا״",
+   status:"מטלת אמצע", warm:true, context:"New School · עבודה בצוות",
+   title:"מתכננים למידה לבוחן: יחידה מקוונת",
+   short:"יחידה מקוונת של כ־10 דקות לבית ספר לשפות: איך מתכננים למידה לבוחן, עם יעד ברור, משימות קטנות וזמן לחזרה.",
    note:"New School הוא ארגון אמיתי, אבל הצורך ההדרכתי הומצא לצורך המטלה.",
-   challenge:"[[מה התרחיש]]", audience:"[[מי הלומדים]]", role:"תכנון ובנייה של היחידה.",
-   did:["[[שלבי העבודה]]"], output:"[[מה תכלול היחידה]]", learned:"",
-   media:["צילום מסך של עמוד היחידה","מפת היחידה"], tools:"", link:"" },
- { id:"onboarding", group:"conf", cover:()=>COV.lock("doc"), confidential:true,
+   challenge:"[[מה התרחיש]]", audience:"[[מי הלומדים]]", role:"בצוות הייתי אחראית על החלק הפדגוגי לפי דרישת הלקוח (המומצא), על העיצוב, על הנגישות ועל הרצף של היחידה.",
+   didTitle:"מה יש ביחידה",
+   did:["יעד ברור: משווים יעד מעורפל ליעד ברור, עם נוסחה: מה עושים, כמה עושים ועד מתי.",
+        "מחומר לצעדים: מפרקים נושא גדול לשלוש משימות קטנות.",
+        "חזרה ותרגול: חזרה קצרה, משימה ממוקדת ותרגול בשאלות.",
+        "דוגמה מלאה: התוכנית של נועה לשלושה ימים ושלושה נושאים, עם הסבר לכל שיבוץ.",
+        "בדיקת הבנה: שש שאלות עם משוב, והגשה בסוף."],
+   output:"תוצר מטלת האמצע: יחידה מקוונת באתר, כ־10 דקות, עם פעילויות ובדיקת הבנה.", learned:"",
+   shots:[["img/ns-home.jpg","עמוד הפתיחה"],["img/ns-goal.jpg","יעד מעורפל מול יעד ברור"],["img/ns-tasks.jpg","נושא גדול, משימות קטנות"]],
+   tools:"", link:"" },
+{ id:"onboarding", group:"conf", cover:()=>COV.lock("doc"), confidential:true,
    status:"2025–היום", context:"מהעבודה הנוכחית",
    title:"חומרי קליטה והדרכה לצוות",
    short:"מדריכים לעובדים חדשים, סרטוני הדרכה מוקלטי־מסך למערכות CRM, והכשרה במיומנויות שיחה.",
@@ -551,7 +596,7 @@ addEventListener("pagehide",()=>{ try{ sessionStorage.setItem("y:"+location.path
 const byId=id=>P.find(p=>p.id===id);
 const HREF=id=>ROOT+"projects/"+id+".html";
 const SEL=["ping-pong","copyclick","moodle","penso"].map(byId).filter(Boolean);
-const NEXT_UP=["cupid","video"].map(byId).filter(Boolean);   /* strong projects that lead the full range */
+const NEXT_UP=["cupid","video","dam","behind-screen"].map(byId).filter(Boolean);   /* strong projects that lead the full range */
 const DONE=P.filter(p=>p.group==="featured"||p.group==="more");
 const DONE_ORDERED=[...SEL,...NEXT_UP,...DONE.filter(p=>!SEL.includes(p)&&!NEXT_UP.includes(p))];
 const NOW=P.filter(p=>p.group==="now"), CONF=P.filter(p=>p.group==="conf");
@@ -961,4 +1006,82 @@ if(copyBtn) copyBtn.addEventListener("click",()=>{
       d.className="cur-dot"; d.style.left=e.clientX+"px"; d.style.top=e.clientY+"px"; d.style.background=COLORS[i%4];
       d.style.setProperty("--dx",(Math.cos(a)*r).toFixed(1)+"px"); d.style.setProperty("--dy",(Math.sin(a)*r).toFixed(1)+"px");
       document.body.appendChild(d); setTimeout(()=>d.remove(),600); } });
+})();
+
+/* ======================================================================
+   Dec 2026: sketch cards, lift-the-flap notes, the translator line, one arrow (styles in site.css)
+   ====================================================================== */
+(function(){
+  const root=document.documentElement;
+  root.setAttribute("data-panel","sketch");
+  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* sticky notes in "קצת עליי": grid paper + a proof under a flap that lifts */
+  const ICONS=['<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/><path d="M8 10.5h5"/>',
+    '<path d="M12 3.5l1.9 4.6 4.9.4-3.7 3.2 1.1 4.8L12 14l-4.2 2.5 1.1-4.8-3.7-3.2 4.9-.4z"/>',
+    '<path d="M13.5 3 6 13.5h5.5L10 21l8-11h-5.5z"/>'];
+  const PROOF=[[/פרט/,'דייקתי כל כפתור וכרטיסייה בלומדה <span dir="ltr" style="display:block">Behind the Screen</span>'],
+    [/חווייתית/,'משחק תלת־ממד עם בונה, ולומדה עם קריינית'],
+    [/כלי חדש/,'<span dir="ltr" style="display:block">Storyline, Figma, Unity, Blender</span>וכלי AI חדשים']];
+  const ul=document.querySelector(".stickies");
+  if(ul){
+    root.setAttribute("data-notes","grid"); root.classList.add("flap");
+    ul.querySelectorAll(".sn").forEach((li,i)=>{
+      const sp=li.querySelector("span"); if(!sp) return;
+      const t=sp.textContent.trim(); sp.classList.add("orig");
+      const ic=`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[i%3]}</svg>`;
+      const p=(PROOF.find(([r])=>r.test(t))||[,""])[1];
+      li.insertAdjacentHTML("afterbegin",`<span class="pf"><span class="pl">למשל</span><span class="pt">${p}</span></span>`);
+      li.insertAdjacentHTML("beforeend",`<span class="nf" aria-hidden="true">${ic}<span class="tx">${t}</span><span class="ear"></span></span>`);
+      li.setAttribute("tabindex","0");
+      li.addEventListener("click",()=>li.classList.toggle("open"));
+      li.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); li.classList.toggle("open"); } });
+    });
+    ul.insertAdjacentHTML("beforeend",'<li class="sn-hint">רוצים לגלות מה מסתתר מאחור? <span class="h-hov">העבירו את העכבר על הפתקים</span><span class="h-tap">הקישו על הפתקים</span></li>');
+  }
+
+  /* "the translator" line, after the first paragraph of קצת עליי */
+  const p1=document.querySelector("#about .about-text > p");
+  if(p1){
+    p1.insertAdjacentHTML("afterend",`<p class="xlate" aria-label="אני המתורגמנית: משפת המומחה לשפת הלומד">
+      <span class="who" aria-hidden="true">אני המתורגמנית</span>
+      <span class="xw a" aria-hidden="true">משפת המומחה</span>
+      <svg viewBox="0 0 120 40" aria-hidden="true"><path class="l" pathLength="1" d="M112 20 C 80 17, 44 17, 9 20"/><path class="h" pathLength="1" d="M17 14 L8 20 L17 26"/></svg>
+      <span class="xw b" aria-hidden="true">לשפת הלומד</span></p>`);
+    const x=p1.nextElementSibling;
+    if(reduce || !("IntersectionObserver" in window)) x.classList.add("on");
+    else new IntersectionObserver((es,o)=>es.forEach(e=>{ if(e.isIntersecting){ x.classList.add("on"); o.disconnect(); } }),{threshold:.9}).observe(x);
+  }
+
+  /* one small hand-drawn arrow in the empty space between "קצת עליי" and "מה אני מביאה"; it draws itself on scroll */
+  const NS="http://www.w3.org/2000/svg", W=120, H=62, PATH="M6 14 C 24 2, 44 4, 46 18 C 48 32, 30 34, 32 22 C 34 10, 62 14, 76 30 C 86 42, 98 50, 112 52";
+  let arrow=null;
+  const edge=(sec,which)=>{ let v=which==="top"?Infinity:-Infinity;
+    sec.querySelectorAll("h1,h2,h3,p,a,img,video,svg,li,button,dl,.card,.area,.sn").forEach(el=>{
+      if(el.closest(".scrib")) return; const r=el.getBoundingClientRect(); if(r.width<2||r.height<2) return;
+      if(getComputedStyle(el).visibility==="hidden") return; const off=el.closest(".pre")?30:0;
+      v=which==="top"?Math.min(v,r.top-off):Math.max(v,r.bottom); });
+    return v+scrollY; };
+  function place(){
+    if(arrow){ arrow.remove(); arrow=null; }
+    const a=document.getElementById("about"), s=document.getElementById("skills"); if(!a||!s) return;
+    const prev=edge(a,"bottom"), next=edge(s,"top"), free=next-prev-28;
+    if(!isFinite(free)||free<34) return;
+    const k=Math.min(1,free/H,innerWidth<700?.7:1), w=W*k, h=H*k;
+    const svg=document.createElementNS(NS,"svg"); svg.setAttribute("class","scrib"); svg.setAttribute("viewBox",`0 0 ${W} ${H}`); svg.setAttribute("aria-hidden","true");
+    Object.assign(svg.style,{left:(innerWidth*.3-w/2)+"px",top:(prev+14+(free-h)/2)+"px",width:w+"px",height:h+"px"});
+    const p=document.createElementNS(NS,"path"); p.setAttribute("class","line"); p.setAttribute("d",PATH); p.setAttribute("pathLength","1"); svg.appendChild(p);
+    document.body.appendChild(svg);
+    const L=p.getTotalLength(), e=p.getPointAtLength(L), b=p.getPointAtLength(L-7), ang=Math.atan2(e.y-b.y,e.x-b.x);
+    const pt=t=>[(e.x-9*Math.cos(ang+t)).toFixed(1),(e.y-9*Math.sin(ang+t)).toFixed(1)].join(" ");
+    const hd=document.createElementNS(NS,"path"); hd.setAttribute("class","head"); hd.setAttribute("d",`M${pt(-.5)} L${e.x.toFixed(1)} ${e.y.toFixed(1)} L${pt(.5)}`); svg.appendChild(hd);
+    arrow=svg; draw();
+  }
+  function draw(){ if(!arrow) return; const vh=innerHeight, r=arrow.getBoundingClientRect(), mid=r.top+r.height/2;
+    const p=reduce?1:Math.max(0,Math.min(1,(vh*.95-mid)/(vh*.35)));
+    arrow.querySelector(".line").style.strokeDashoffset=String(1-p); arrow.querySelector(".head").style.opacity=p>.97?"1":"0"; }
+  let tk=false; addEventListener("scroll",()=>{ if(!tk){ tk=true; requestAnimationFrame(()=>{ draw(); tk=false; }); } },{passive:true});
+  let rt; addEventListener("resize",()=>{ clearTimeout(rt); rt=setTimeout(place,150); });
+  addEventListener("load",()=>setTimeout(place,300));
+  if(document.readyState==="complete") setTimeout(place,300);
 })();

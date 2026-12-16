@@ -1128,3 +1128,89 @@ a.tile{text-decoration:none; color:inherit}
 @media (min-width:351px){ .c-list a:not(.c-btn){white-space:nowrap} }
 @media (max-width:760px){ .contact-grid{grid-template-columns:1fr} .c-list li{column-gap:8px; grid-template-columns:20px 3.4em minmax(0,auto) auto} .c-list a:not(.c-btn){font-size:.94rem} .c-btn{margin-inline-start:-6px} }
 @media (max-width:350px){ .c-list li{grid-template-columns:20px minmax(0,auto) auto} .c-lb{display:none} }
+
+/* ======================================================================
+   Dec 2026: sketch cards, lift-the-flap notes, the translator line, one arrow,
+   calmer about text and a fourth skills card. Turned on by site.js (html[data-panel], [data-notes], .flap)
+   ====================================================================== */
+/* --- project cards: a pencil outline + hatched shadow; colour comes in on hover --- */
+html[data-panel] .card{ overflow:visible; position:relative }
+html[data-panel] :has(> a.card){ position:relative; z-index:0 }
+html[data-panel] .card .cover{ overflow:hidden; border-radius:var(--r2) var(--r2) 0 0 }
+html[data-panel] #more-grid .card .cover, html[data-panel] #now-grid .card .cover, html[data-panel] #conf-grid .card .cover{ border-radius:calc(var(--r1) - 3px) }
+html[data-panel] #more-grid, html[data-panel] #now-grid, html[data-panel] #conf-grid{ row-gap:var(--s4) }
+/* a card never moves on hover: moving it would lift its own shadow on top of it */
+html[data-panel] .card:hover, html[data-panel] .card:focus-visible{ transform:none }
+html[data-panel="sketch"] .card{ border-color:transparent; box-shadow:none; background:var(--surface); border-radius:22px 6px 18px 8px / 8px 18px 6px 22px }
+html[data-panel="sketch"] .card::before{ content:""; position:absolute; inset:-5px -3px -4px -6px; pointer-events:none;
+  border:2px solid var(--navy); border-radius:255px 14px 225px 16px / 16px 225px 14px 255px; transform:rotate(-.7deg); transition:transform .35s ease }
+html[data-panel="sketch"] .card::after{ content:""; position:absolute; inset:0; pointer-events:none; transform:translate(9px,9px);
+  clip-path:polygon(calc(100% - 9px) 0,100% 0,100% 100%,0 100%,0 calc(100% - 9px),calc(100% - 9px) calc(100% - 9px));
+  border-radius:inherit; background:repeating-linear-gradient(-45deg, var(--navy) 0 1.4px, transparent 1.4px 6px); opacity:.32; transition:opacity .3s }
+html[data-panel="sketch"] .card .cover img{ filter:saturate(.25) contrast(1.05); transition:filter .5s ease, transform .5s ease }
+html[data-panel="sketch"] .card:hover::before{ transform:rotate(.5deg) }
+html[data-panel="sketch"] .card:hover::after{ opacity:.55 }
+html[data-panel="sketch"] .card:hover .cover img, html[data-panel="sketch"] .card:focus-visible .cover img{ filter:none }
+html[data-panel="sketch"] .dark .card::before{ border-color:var(--sage) }
+html[data-panel="sketch"] .dark .card::after{ background:repeating-linear-gradient(-45deg, var(--sage) 0 1.4px, transparent 1.4px 6px); opacity:.5 }
+html[data-panel="sketch"] .dark .card:hover::after{ opacity:.75 }
+
+/* --- sticky notes: grid paper, pencil outline, coloured tape; the bottom lifts to show a proof --- */
+.sn .nf, .sn .pf, .sn .ear, .sn-hint{ display:none }
+html[data-notes] .sn > .orig{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap }
+html[data-notes] .sn{ background:none; box-shadow:none; transform:none; padding:0 !important; overflow:visible; position:relative }
+html[data-notes] .sn::before, html[data-notes] .sn::after{ display:none }
+.sn .ic{ width:30px; height:30px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; flex:none }
+.sn .tx{ font-family:"Gveret Levin","Assistant",cursive; line-height:1.25 }
+html[data-notes="grid"] .sn{ --tape:#F2C76E; display:block; transform:rotate(var(--r,-2deg)) }
+html[data-notes="grid"] .sn-p{ --tape:#EA7186 } html[data-notes="grid"] .sn-l{ --tape:#BD9DEA }
+html[data-notes="grid"] .sn .nf{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; text-align:center;
+  width:100%; box-sizing:border-box; aspect-ratio:1; padding:18px 12px; color:var(--navy); position:relative; background-color:#fff;
+  background-image:linear-gradient(rgba(46,44,82,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(46,44,82,.08) 1px,transparent 1px);
+  background-size:18px 18px; border:1.8px solid var(--navy); border-radius:18px 4px 14px 6px / 6px 14px 4px 18px }
+html[data-notes="grid"] .sn .nf::before{ content:""; position:absolute; top:-10px; left:50%; width:58px; height:18px; transform:translateX(-50%) rotate(-3deg);
+  background:repeating-linear-gradient(-45deg,var(--tape) 0 3px,color-mix(in srgb,var(--tape) 55%,transparent) 3px 6px); opacity:.9; border-radius:2px }
+html[data-notes="grid"] .sn .tx{ font-size:1.12rem }
+html.flap .sn{ perspective:700px; cursor:pointer; outline:none }
+html.flap .sn .pf{ display:flex; flex-direction:column; justify-content:flex-end; align-items:center; gap:4px; text-align:center;
+  position:absolute; inset:0; padding:12px 12px 16px; color:var(--navy); font:500 .86rem/1.35 var(--f-head);
+  background:#F8F6F2; border:1.5px dashed rgba(46,44,82,.38); border-radius:18px 4px 14px 6px / 6px 14px 4px 18px }
+html.flap .sn .pf .pl{ font-size:.72rem; font-weight:700; color:var(--coral-ink,#B23A55) }
+html.flap .sn .nf{ z-index:1; transform-origin:50% 0; transition:transform .6s cubic-bezier(.3,.7,.2,1), box-shadow .6s; backface-visibility:hidden }
+html.flap .sn:hover .nf, html.flap .sn:focus-visible .nf, html.flap .sn.open .nf{ transform:rotateX(64deg); box-shadow:0 18px 18px -12px rgba(46,44,82,.35) }
+html.flap .sn .ear{ display:block; position:absolute; left:-1.8px; bottom:-1.8px; width:22px; height:22px; border-bottom-left-radius:6px;
+  background:linear-gradient(to top right, var(--bg,#EBE8E7) 48%, #DCD6E8 50%, #fff 72%); box-shadow:2px -2px 3px rgba(46,44,82,.12); transition:width .3s, height .3s }
+html.flap .sn:hover .ear{ width:0; height:0 }
+html.flap .sn:focus-visible .nf{ outline:2px solid var(--coral); outline-offset:3px }
+html.flap .sn-hint{ display:block; grid-column:1 / -1; justify-self:stretch; list-style:none; margin:6px 0 0; text-align:center; color:var(--muted); font-size:.9rem }
+.sn-hint .h-tap{ display:none }
+@media (hover:none){ .sn-hint .h-hov{ display:none } .sn-hint .h-tap{ display:inline } }
+@media (max-width:700px){ html.flap .sn .pf{ font-size:.72rem; padding:8px 6px 10px; justify-content:center } html.flap .sn .pf .pl{ font-size:.62rem }
+  html.flap .sn:hover .nf, html.flap .sn.open .nf, html.flap .sn:focus-visible .nf{ transform:rotateX(84deg) } }
+@media (prefers-reduced-motion:reduce){ html.flap .sn .nf{ transition:none } }
+
+/* --- "the translator" line in קצת עליי --- */
+.xlate{ display:flex; align-items:center; flex-wrap:wrap; gap:4px 10px; margin:4px 0 16px; color:var(--ink); font:600 1.12rem/1.4 var(--f-head) }
+.xlate .who{ font-weight:400; color:var(--text) }
+.xlate .xw{ white-space:nowrap }
+.xlate svg{ width:56px; height:28px; overflow:visible; flex:none }
+.xlate svg path{ fill:none; stroke:var(--coral); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:1 }
+.xlate svg .l{ transition:stroke-dashoffset .7s .2s ease }
+.xlate svg .h{ transition:stroke-dashoffset .2s .85s ease }
+.xlate.on svg path{ stroke-dashoffset:0 }
+@media (prefers-reduced-motion:reduce){ .xlate svg path{ transition:none !important } }
+@media (max-width:700px){ .xlate{ font-size:1.02rem; gap:2px 8px } .xlate svg{ width:40px } }
+
+/* --- one small hand-drawn arrow, from "קצת עליי" to "מה אני מביאה" --- */
+.scrib{ position:absolute; z-index:2; pointer-events:none; overflow:visible }
+.scrib path{ fill:none; stroke:var(--coral); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; vector-effect:non-scaling-stroke; stroke-dasharray:1; stroke-dashoffset:1 }
+.scrib .head{ stroke-dasharray:none; opacity:0; transition:opacity .25s ease }
+
+/* --- about: same text size as the rest of the site, and fewer emphases --- */
+#about .about-text > p{ font-size:1.125rem; line-height:1.7 }
+#about .about-text > p b{ font-weight:inherit }
+#about .about-brief dt{ color:var(--muted) }
+
+/* --- skills: four cards --- */
+@media (min-width:1100px){ #skills .areas{ grid-template-columns:repeat(4,minmax(0,1fr)) } }
+@media (min-width:861px) and (max-width:1099px){ #skills .areas{ grid-template-columns:repeat(2,minmax(0,1fr)) } }
